@@ -1,0 +1,39 @@
+name: Something is wrong
+description: Tell what happened, so it can be fixed.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you saw, and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: You find it in Settings, About.
+      placeholder: "0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your system
+      options:
+        - Windows 11
+        - Windows 10
+        - Raspberry Pi
+        - Linux on a PC
+    validations:
+      required: true
+  - type: input
+    id: radio
+    attributes:
+      label: Your radio
+      placeholder: "RTL-SDR Blog V4"
+  - type: textarea
+    id: more
+    attributes:
+      label: Photos and logs
+      description: Drag them in here. The logs are in Settings, Files, Open logs.

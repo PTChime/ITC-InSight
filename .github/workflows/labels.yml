@@ -1,0 +1,24 @@
+name: Label the system
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          answer=$(printf '%s\n' "$BODY" | tr -d '\r' | sed -n '/^### Your system$/,$p' | sed -n '2,${/./{p;q}}')
+          case "$answer" in
+            "Windows 11"|"Windows 10") label="windows" ;;
+            "Raspberry Pi") label="raspberry pi" ;;
+            "Linux on a PC") label="linux" ;;
+            *) exit 0 ;;
+          esac
+          gh issue edit "$NUMBER" --add-label "$label"

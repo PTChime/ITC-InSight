@@ -1,0 +1,150 @@
+ITC INSIGHT
+END-USER LICENSE AGREEMENT
+
+Version 1.0
+Copyright (c) 2026 PTChime. All rights reserved.
+
+
+IMPORTANT: PLEASE READ THIS AGREEMENT BEFORE YOU INSTALL OR USE THE SOFTWARE.
+
+By installing, copying or using the Software, You agree to this Agreement. If You
+do not agree, do not install, copy or use the Software.
+
+
+1. DEFINITIONS
+
+"Software" means the ITC InSight program, its files and its documentation.
+
+"Licensor" means PTChime, the owner of the Software.
+
+"You" means the person who installs or uses the Software.
+
+"Noncommercial Purposes" means hobby, private study, teaching and private
+entertainment, without any anticipated commercial application.
+
+
+2. LICENSE GRANT
+
+As long as You comply with this Agreement, the Licensor grants You a free, personal,
+non-exclusive, non-transferable license to:
+
+  (a) install and use the Software on any number of devices that You own or
+      control, for Noncommercial Purposes;
+
+  (b) make backup copies of the Software for Your own use; and
+
+  (c) make Your own tools, for Noncommercial Purposes, that read the files the
+      Software saves or the data it shares with other programs.
+
+
+3. RESTRICTIONS
+
+You may not:
+
+  (a) distribute, publish, sell, rent, lease, lend or sublicense the Software. You
+      may share links to its official page;
+
+  (b) modify the Software or create derivative works based on it;
+
+  (c) reverse engineer, decompile or disassemble the Software;
+
+  (d) remove or change any copyright notice or license in the Software; or
+
+  (e) use the Software for anything that is against the law.
+
+These restrictions do not apply where applicable law gives You a right that an
+agreement cannot take away, or where a license named in Section 5 gives You more
+rights.
+
+
+4. OWNERSHIP
+
+The Software is licensed to You, not sold. The Licensor keeps all rights that this
+Agreement does not expressly grant.
+
+The Licensor claims no rights in the files that You create with the Software.
+
+
+5. THIRD-PARTY SOFTWARE
+
+The Software contains and comes with software made by others. It is listed in the
+file Licenses.txt, together with its licenses. Those licenses apply to that software
+instead of this Agreement, and nothing in this Agreement limits the rights they give
+You.
+
+If there is a folder "radio", the programs in it are separate programs under the GNU
+General Public License, version 2. Their source code is available on the page where
+the Software is offered for download.
+
+
+6. SAFETY NOTICE
+
+THE SOFTWARE IS FOR HOBBY USE ONLY. WHAT IT SHOWS CAN BE LATE, WRONG OR INCOMPLETE.
+NEVER USE IT TO DECIDE WHETHER IT IS SAFE TO BE ON OR NEAR A TRACK, TO CROSS A TRACK,
+OR TO MOVE OR STOP A TRAIN.
+
+The Software is not affiliated with, approved by or checked by any railroad. The
+names of railroads, companies and products belong to their owners.
+
+
+7. RADIO LAWS
+
+The Software only receives. It does not transmit, and it does not decrypt encrypted
+messages.
+
+Laws on receiving radio communications, and on disclosing or using what You receive,
+differ from place to place. In the United States they include 47 U.S.C. 605 and
+18 U.S.C. 2511. You are responsible for complying with the laws that apply to You.
+The Software is not intended for any activity that these laws prohibit, and You may
+not use it for one.
+
+
+8. PRIVACY
+
+The Software has no accounts, no advertising and no tracking. It sends nothing about
+You, or about what it receives, to the Licensor. It uses the internet as follows:
+
+  (a) The map loads its images from OpenStreetMap or the U.S. Geological Survey.
+      They receive Your IP address and the area You are viewing.
+
+  (b) On Windows, Microsoft Edge WebView2 displays the window. It can send diagnostic
+      data to Microsoft.
+
+
+9. UPDATES AND SUPPORT
+
+The Licensor does not have to provide updates or support. A new version of the
+Software may come with a new agreement. This Agreement continues to apply to the
+version it came with.
+
+
+10. DISCLAIMER OF WARRANTIES
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS"
+AND "WITH ALL FAULTS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THIS
+INCLUDES THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+TITLE, NON-INFRINGEMENT AND ACCURACY. YOU USE THE SOFTWARE AT YOUR OWN RISK.
+
+
+11. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR IS NOT LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR OTHER DAMAGES ARISING OUT OF
+THIS AGREEMENT OR THE USE OF THE SOFTWARE, OR THE INABILITY TO USE IT, UNDER ANY LEGAL
+THEORY, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+Some places do not allow some of these exclusions or limitations, so parts of
+Sections 10 and 11 may not apply to You.
+
+
+12. GENERAL
+
+This is the entire agreement between You and the Licensor about the Software. If a
+part of it cannot be enforced, the rest stays in effect. If the Licensor does not
+enforce a part of it, that is not a waiver of that part.
+
+
+13. CONTACT
+
+Questions and problems: the official page of the Software on GitHub.
+https://github.com/PTChime/ITC-InSight
